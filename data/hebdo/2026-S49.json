@@ -1,0 +1,1423 @@
+{
+  "semaine": "2026-S49",
+  "debut": "2026-11-30",
+  "fin": "2026-12-06",
+  "genere": "2026-12-07T13:28:34.324Z",
+  "chiffres": {
+    "alertes": 1,
+    "avisCertFr": 39,
+    "avisCertSante": 17,
+    "kevAjoutees": 6,
+    "critiques": 14,
+    "signauxPresse": 11,
+    "surParcSuivi": 18
+  },
+  "alertes": [
+    {
+      "id": "certfr:CERTFR-2026-ALE-018",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-018",
+      "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance",
+      "resume": "<span class=\"important-content\"[Mise à jour du 03 décembre 2026]</span<br/ Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans l'attente de la disponibilité des correctifs, l'avis de sécurité…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "date": "2026-12-02",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-133311",
+        "CVE-2026-133275",
+        "CVE-2026-133324",
+        "CVE-2026-133323",
+        "CVE-2026-133303"
+      ],
+      "nbCves": 5,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-133311",
+        "CVE-2026-133275",
+        "CVE-2026-133324",
+        "CVE-2026-133323",
+        "CVE-2026-133303"
+      ],
+      "epssMax": 0.1242,
+      "epssCve": "CVE-2026-133323",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+          "lien": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Mitel - CVE-2026-133323",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/mitel-cve-2026-133323-2026-11-20"
+        }
+      ],
+      "doublonDe": null
+    }
+  ],
+  "kev": [
+    {
+      "id": "kev:CVE-2026-139934",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-139934",
+      "titre": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "resume": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-139934"
+      ],
+      "epssMax": 0.0283,
+      "epssCve": "CVE-2026-139934",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
+          "lien": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
+          "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-61500",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-61500",
+      "titre": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "resume": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "date": "2026-11-30",
+      "editeurs": [
+        "Rejetto"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-61500"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-61500"
+      ],
+      "epssMax": 0.5532,
+      "epssCve": "CVE-2026-61500",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-80325",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-80325",
+      "titre": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "resume": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Ping Identity"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-80325"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-80325"
+      ],
+      "epssMax": 0.0306,
+      "epssCve": "CVE-2026-80325",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-80326",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-80326",
+      "titre": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "resume": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Ping Identity"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-80326"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-80326"
+      ],
+      "epssMax": 0.0253,
+      "epssCve": "CVE-2026-80326",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-87887",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-87887",
+      "titre": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "resume": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "date": "2026-12-03",
+      "editeurs": [
+        "Acronis"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-87887"
+      ],
+      "epssMax": 0.0184,
+      "epssCve": "CVE-2026-87887",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "BleepingComputer",
+          "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
+          "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+          "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-125160",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-125160",
+      "titre": "TYPO3 CMS Information Disclosure Vulnerability",
+      "resume": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "date": "2026-11-30",
+      "editeurs": [
+        "TYPO3"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-125160"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-125160"
+      ],
+      "epssMax": 0.0092,
+      "epssCve": "CVE-2026-125160",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "parcSuivi": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1677",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1677",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Red Hat"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-72051",
+        "CVE-2026-74597",
+        "CVE-2026-97931",
+        "CVE-2026-74669",
+        "CVE-2026-53613",
+        "CVE-2026-52929",
+        "CVE-2026-53374",
+        "CVE-2026-63921",
+        "CVE-2026-86805",
+        "CVE-2026-74569",
+        "CVE-2026-89922",
+        "CVE-2026-72255"
+      ],
+      "nbCves": 141,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-111497"
+      ],
+      "epssMax": 1,
+      "epssCve": "CVE-2026-111497",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "BleepingComputer",
+          "titre": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+          "lien": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+          "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+          "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        },
+        {
+          "source": "ZATAZ",
+          "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
+          "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Linux - CVE-2026-139281",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/linux-cve-2026-139281-2026-12-04"
+        },
+        {
+          "source": "CERT Santé",
+          "titre": "Linux - CVE-2026-139281",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/linux-cve-2026-139281-2026-12-01"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1678",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1678",
+      "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Ubuntu"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-61859",
+        "CVE-2020-25675",
+        "CVE-2025-40273",
+        "CVE-2026-53467",
+        "CVE-2026-61871",
+        "CVE-2026-46119",
+        "CVE-2026-74394",
+        "CVE-2026-86423",
+        "CVE-2026-80716",
+        "CVE-2026-45359",
+        "CVE-2026-106575",
+        "CVE-2020-27751"
+      ],
+      "nbCves": 188,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.8666,
+      "epssCve": "CVE-2026-98432",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1643",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1643",
+      "titre": "Vulnérabilité dans les produits HPE Aruba Networking",
+      "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+      "date": "2026-11-30",
+      "editeurs": [
+        "HPE Aruba Networking"
+      ],
+      "suivis": [
+        "HPE / Aruba"
+      ],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.7254,
+      "epssCve": "CVE-2026-114938",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1676",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1676",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+      "date": "2026-12-04",
+      "editeurs": [
+        "SUSE"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-80547",
+        "CVE-2026-43198",
+        "CVE-2026-98532",
+        "CVE-2026-99299",
+        "CVE-2026-98740",
+        "CVE-2026-99338",
+        "CVE-2026-54369",
+        "CVE-2026-98476",
+        "CVE-2026-99297",
+        "CVE-2026-89959",
+        "CVE-2025-62168",
+        "CVE-2026-89575"
+      ],
+      "nbCves": 372,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.6267,
+      "epssCve": "CVE-2025-62168",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1674",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1674",
+      "titre": "Vulnérabilité dans Microsoft Azure",
+      "resume": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-139934"
+      ],
+      "epssMax": 0.0283,
+      "epssCve": "CVE-2026-139934",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1644",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1644",
+      "titre": "Multiples vulnérabilités dans les produits Cisco",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+      "date": "2026-11-30",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-123634",
+        "CVE-2026-123007",
+        "CVE-2026-113425",
+        "CVE-2026-126714",
+        "CVE-2026-121810",
+        "CVE-2026-123633"
+      ],
+      "nbCves": 6,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.4598,
+      "epssCve": "CVE-2026-123007",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1666",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1666",
+      "titre": "Vulnérabilité dans les produits HPE Aruba Networking",
+      "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+      "date": "2026-12-03",
+      "editeurs": [
+        "HPE Aruba Networking"
+      ],
+      "suivis": [
+        "HPE / Aruba"
+      ],
+      "cves": [
+        "CVE-2026-95800"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0091,
+      "epssCve": "CVE-2026-95800",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1679",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1679",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Debian"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-99684",
+        "CVE-2026-99591",
+        "CVE-2026-99688",
+        "CVE-2026-99735",
+        "CVE-2026-138917",
+        "CVE-2026-99689",
+        "CVE-2026-99272",
+        "CVE-2026-138864",
+        "CVE-2026-99770",
+        "CVE-2026-99387",
+        "CVE-2026-139054",
+        "CVE-2026-138916"
+      ],
+      "nbCves": 256,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0171,
+      "epssCve": "CVE-2026-99858",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1673",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1673",
+      "titre": "Multiples vulnérabilités dans Synology DSM",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Synology"
+      ],
+      "suivis": [
+        "Synology"
+      ],
+      "cves": [
+        "CVE-2026-18919",
+        "CVE-2026-16549",
+        "CVE-2026-19215",
+        "CVE-2026-19689",
+        "CVE-2026-19690",
+        "CVE-2026-19214",
+        "CVE-2026-13660",
+        "CVE-2026-19216"
+      ],
+      "nbCves": 8,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0092,
+      "epssCve": "CVE-2026-19689",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:10403",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Dell - CVE-2026-80472",
+      "resume": "Il s'agit d'une vulnérabilité dans Dell Secure Connect Gateway Virtual Edition. Dell Secure Connect Gateway Virtual Edition est une appliance virtuelle de Dell. Elle sert de...",
+      "lien": "https://cyberveille.esante.gouv.fr/alertes/dell-cve-2026-80472-2026-11-30",
+      "date": "2026-11-30",
+      "editeurs": [
+        "Dell"
+      ],
+      "suivis": [
+        "Dell"
+      ],
+      "cves": [
+        "CVE-2026-80472"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0087,
+      "epssCve": "CVE-2026-80472",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:10415",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "HPE - CVE-2026-137285",
+      "resume": "Il s'agit d'une vulnérabilité d'identifiants codés en dur dans HPE Networking Central On-Premises. HPE Networking Central On-Premises est une plateforme de gestion de réseau...",
+      "lien": "https://cyberveille.esante.gouv.fr/alertes/hpe-cve-2026-137285-2026-12-02",
+      "date": "2026-12-02",
+      "editeurs": [
+        "HPE"
+      ],
+      "suivis": [
+        "HPE / Aruba"
+      ],
+      "cves": [
+        "CVE-2026-137285"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0085,
+      "epssCve": "CVE-2026-137285",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+          "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1660",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1660",
+      "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+      "date": "2026-12-03",
+      "editeurs": [
+        "Synology"
+      ],
+      "suivis": [
+        "Synology"
+      ],
+      "cves": [
+        "CVE-2026-141947",
+        "CVE-2026-13637",
+        "CVE-2026-13615"
+      ],
+      "nbCves": 3,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0076,
+      "epssCve": "CVE-2026-141947",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:10426",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "TeamViewer - CVE-2026-125689",
+      "resume": "Il s'agit d'une vulnérabilité dans la fonction de décodage des trames côté visionneuse de TeamViewer Full Client. TeamViewer Full Client est un logiciel d'accès, de contrôle et d...",
+      "lien": "https://cyberveille.esante.gouv.fr/alertes/teamviewer-cve-2026-125689-2026-12-04",
+      "date": "2026-12-04",
+      "editeurs": [
+        "TeamViewer"
+      ],
+      "suivis": [
+        "TeamViewer / AnyDesk"
+      ],
+      "cves": [
+        "CVE-2026-125689"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0075,
+      "epssCve": "CVE-2026-125689",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:10424",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Veeam - CVE-2026-93027",
+      "resume": "Il s'agit d'une vulnérabilité dans les interfaces de connecteur SSH du service de sauvegarde de Veeam Backup & Replication. Veeam Backup & Replication est une solution de sauvegarde...",
+      "lien": "https://cyberveille.esante.gouv.fr/alertes/veeam-cve-2026-93027-2026-12-04",
+      "date": "2026-12-04",
+      "editeurs": [
+        "Veeam"
+      ],
+      "suivis": [
+        "Veeam"
+      ],
+      "cves": [
+        "CVE-2026-93027"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0069,
+      "epssCve": "CVE-2026-93027",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1653",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1653",
+      "titre": "Multiples vulnérabilités dans Google Chrome",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+      "date": "2026-12-02",
+      "editeurs": [
+        "Google"
+      ],
+      "suivis": [
+        "Google Chrome"
+      ],
+      "cves": [
+        "CVE-2026-141851",
+        "CVE-2026-141906",
+        "CVE-2026-141800",
+        "CVE-2026-141786",
+        "CVE-2026-141816",
+        "CVE-2026-141710",
+        "CVE-2026-141847",
+        "CVE-2026-141764",
+        "CVE-2026-141773",
+        "CVE-2026-141826",
+        "CVE-2026-141780",
+        "CVE-2026-141881"
+      ],
+      "nbCves": 151,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0058,
+      "epssCve": "CVE-2026-121229",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Google - CVE-2026-141877",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/google-cve-2026-141877-2026-12-02"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1651",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1651",
+      "titre": "Multiples vulnérabilités dans Citrix XenServer",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+      "date": "2026-12-01",
+      "editeurs": [
+        "Citrix"
+      ],
+      "suivis": [
+        "Citrix / NetScaler"
+      ],
+      "cves": [
+        "CVE-2026-137709",
+        "CVE-2026-119782",
+        "CVE-2026-119781"
+      ],
+      "nbCves": 3,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0051,
+      "epssCve": "CVE-2026-119782",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1641",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1641",
+      "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ",
+      "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "date": "2026-11-30",
+      "editeurs": [
+        "VMware"
+      ],
+      "suivis": [
+        "VMware / Broadcom"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "autresCritiques": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1663",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1663",
+      "titre": "Multiples vulnérabilités dans Tenable Enclave Security",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+      "date": "2026-12-03",
+      "editeurs": [
+        "Tenable"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-131884",
+        "CVE-2026-131882",
+        "CVE-2025-66199",
+        "CVE-2026-131896",
+        "CVE-2026-56862",
+        "CVE-2026-94265",
+        "CVE-2026-97032",
+        "CVE-2026-42507",
+        "CVE-2026-33818",
+        "CVE-2026-39830",
+        "CVE-2026-80255",
+        "CVE-2026-34180"
+      ],
+      "nbCves": 199,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.9438,
+      "epssCve": "CVE-2023-48795",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1652",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1652",
+      "titre": "Vulnérabilité dans les produits Atlassian",
+      "resume": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+      "date": "2026-12-02",
+      "editeurs": [
+        "Atlassian"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.7254,
+      "epssCve": "CVE-2026-114938",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "menaces": [
+    {
+      "id": "certfr:CERTFR-2026-ACT-050",
+      "source": "CERT-FR",
+      "type": "actualite",
+      "reference": "CERTFR-2026-ACT-050",
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+      "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+      "date": "2026-11-30",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "info",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "signauxPresse": [
+    {
+      "id": "actu:https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below…",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "date": "2026-12-05",
+      "editeurs": [],
+      "suivis": [
+        "Veeam"
+      ],
+      "cves": [
+        "CVE-2026-58072"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0047,
+      "epssCve": "CVE-2026-58072",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active"
+      ],
+      "relais": [
+        {
+          "source": "BleepingComputer",
+          "titre": "OpenEMR healthcare software bugs exploited for credential theft",
+          "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "Hackers now exploiting critical Veeam flaws patched in August",
+      "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "date": "2026-12-04",
+      "editeurs": [],
+      "suivis": [
+        "Veeam"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "resume": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "date": "2026-11-30",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0732,
+      "epssCve": "CVE-2026-125812",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique",
+        "exécution de code à distance"
+      ],
+      "relais": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+          "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been…",
+      "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "date": "2026-12-02",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-124827"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0335,
+      "epssCve": "CVE-2026-124827",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exécution de code à distance",
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "resume": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286,…",
+      "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "date": "2026-11-30",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-124286"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0072,
+      "epssCve": "CVE-2026-124286",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "resume": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed…",
+      "lien": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "date": "2026-12-04",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille non corrigée"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "resume": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "date": "2026-12-03",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exécution de code à distance",
+        "faille critique"
+      ],
+      "relais": [
+        {
+          "source": "The Hacker News",
+          "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+          "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's…",
+      "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "date": "2026-12-03",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes,…",
+      "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "date": "2026-12-02",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exécution de code à distance"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "resume": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed…",
+      "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "date": "2026-11-30",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique",
+        "faille non corrigée"
+      ],
+      "relais": [
+        {
+          "source": "The Hacker News",
+          "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+          "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "resume": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the…",
+      "lien": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "date": "2026-11-30",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    }
+  ]
+}
