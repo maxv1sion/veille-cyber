@@ -1,0 +1,2486 @@
+{
+  "semaine": "2026-S50",
+  "debut": "2026-12-07",
+  "fin": "2026-12-13",
+  "genere": "2026-12-14T19:17:51.521Z",
+  "chiffres": {
+    "alertes": 4,
+    "avisCertFr": 56,
+    "avisCertSante": 12,
+    "kevAjoutees": 12,
+    "critiques": 32,
+    "signauxPresse": 10,
+    "surParcSuivi": 42
+  },
+  "alertes": [
+    {
+      "id": "certfr:CERTFR-2026-ALE-020",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-020",
+      "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS",
+      "resume": "<span class=\"important-content\"[Mise à jour du 14 décembre 2026]</span<br Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. [Mise à jour du 11 décembre 2026]<br Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "nbCves": 2,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-142748",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "LeMagIT",
+          "titre": "NemesIIS : la faille de pré-authentification d’IIS et ASP.NET déjà exploitée en masse",
+          "lien": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse"
+        },
+        {
+          "source": "LeMagIT",
+          "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+          "lien": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+          "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+          "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+          "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+          "lien": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+          "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+          "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+          "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+        },
+        {
+          "source": "Clubic",
+          "titre": "Windows 11 : le Patch Tuesday de décembre débloque les PC qui redémarraient en boucle depuis fin octobre",
+          "lien": "https://www.clubic.com/actualite-643585-windows-11-le-patch-tuesday-de-decembre-debloque-les-pc-qui-redemarraient-en-boucle-depuis-fin-octobre.html"
+        },
+        {
+          "source": "Clubic",
+          "titre": "Patch Tuesday de décembre : Microsoft corrige plus de 1 300 failles de sécurité, dont 811 rien que sur Windows",
+          "lien": "https://www.clubic.com/actualite-643462-patch-tuesday-de-decembre-microsoft-corrige-plus-de-1-300-failles-de-securite-dont-811-rien-que-sur-windows.html"
+        },
+        {
+          "source": "LeMagIT",
+          "titre": "Microsoft : un patch tuesday de décembre colossal",
+          "lien": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+          "lien": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Microsoft - CVE-2026-105519",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/microsoft-cve-2026-105519-2026-12-11"
+        },
+        {
+          "source": "CERT Santé",
+          "titre": "Microsoft - CVE-2026-142748",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/microsoft-cve-2026-142748-2026-12-09"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-ALE-019",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-019",
+      "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+      "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité lorsqu'un utilisateur ouvre un courriel piégé dans Outlook Web Access. Microsoft indique…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "date": "2026-12-07",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145693"
+      ],
+      "epssMax": 0.2379,
+      "epssCve": "CVE-2026-145693",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+          "lien": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "lien": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Microsoft - CVE-2026-145693",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/microsoft-cve-2026-145693-2026-12-07"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-ALE-022",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-022",
+      "titre": "Vulnérabilité dans Cisco Secure Email Gateway",
+      "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits root.<br Elle se trouve dans le moteur anti-pourriels (Anti-Spam). L'éditeur indique que cette vulnérabilité est activement exploitée.",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-131530"
+      ],
+      "epssMax": 0.0997,
+      "epssCve": "CVE-2026-131530",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "BleepingComputer",
+          "titre": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Cisco - CVE-2026-131530",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/cisco-cve-2026-131530-2026-12-10"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-ALE-021",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-021",
+      "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer",
+      "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer un contournement de l'authentification de l'interface de gestion et une exécution de code arbitraire à distance via des requêtes HTTP ou HTTPS spécialement conçues. Fortinet indique que la…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Fortinet"
+      ],
+      "suivis": [
+        "Fortinet"
+      ],
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-147577"
+      ],
+      "epssMax": 0.04,
+      "epssCve": "CVE-2026-147577",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "Clubic",
+          "titre": "Fortinet : une nouvelle faille critique exploitée pour contourner l'authentification de son outil d'administration réseau",
+          "lien": "https://www.clubic.com/actualite-643735-fortinet-une-nouvelle-faille-critique-exploitee-pour-contourner-l-authentification-de-son-outil-d-administration-reseau.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+          "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Fortinet - CVE-2026-147577",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/fortinet-cve-2026-147577-2026-12-11"
+        }
+      ],
+      "doublonDe": null
+    }
+  ],
+  "kev": [
+    {
+      "id": "kev:CVE-2026-142748",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-142748",
+      "titre": "Microsoft .NET Framework Code Injection Vulnerability",
+      "resume": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142748"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-142748",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": true,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-105519",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-105519",
+      "titre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "resume": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-105519"
+      ],
+      "epssMax": 0.5547,
+      "epssCve": "CVE-2026-105519",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-145693",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-145693",
+      "titre": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "resume": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "date": "2026-12-07",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145693"
+      ],
+      "epssMax": 0.2379,
+      "epssCve": "CVE-2026-145693",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-131530",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-131530",
+      "titre": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "resume": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-131530"
+      ],
+      "epssMax": 0.0997,
+      "epssCve": "CVE-2026-131530",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-147577",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-147577",
+      "titre": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "resume": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Fortinet"
+      ],
+      "suivis": [
+        "Fortinet"
+      ],
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-147577"
+      ],
+      "epssMax": 0.04,
+      "epssCve": "CVE-2026-147577",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-0342",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-0342",
+      "titre": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "resume": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Palo Alto Networks"
+      ],
+      "suivis": [
+        "Palo Alto Networks"
+      ],
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-0342"
+      ],
+      "epssMax": 0.0161,
+      "epssCve": "CVE-2026-0342",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-52910",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-52910",
+      "titre": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "resume": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Linux"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-52910"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-52910"
+      ],
+      "epssMax": 0.0036,
+      "epssCve": "CVE-2026-52910",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+          "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+          "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-145717",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-145717",
+      "titre": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "resume": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "date": "2026-12-09",
+      "editeurs": [
+        "F5"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-145717"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145717"
+      ],
+      "epssMax": 0.1246,
+      "epssCve": "CVE-2026-145717",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-136858",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-136858",
+      "titre": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "resume": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "date": "2026-12-10",
+      "editeurs": [
+        "JetBrains"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-136858"
+      ],
+      "epssMax": 0.1079,
+      "epssCve": "CVE-2026-136858",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-140097",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-140097",
+      "titre": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "resume": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Vite"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-140097"
+      ],
+      "epssMax": 0.0426,
+      "epssCve": "CVE-2026-140097",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-144435",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-144435",
+      "titre": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "resume": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "date": "2026-12-09",
+      "editeurs": [
+        "F5"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-144435"
+      ],
+      "epssMax": 0.0249,
+      "epssCve": "CVE-2026-144435",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-23871",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-23871",
+      "titre": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "resume": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Meta Platforms"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-23871"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-23871"
+      ],
+      "epssMax": 0.0159,
+      "epssCve": "CVE-2026-23871",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "parcSuivi": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1724",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1724",
+      "titre": "Multiples vulnérabilités dans les produits Citrix",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Citrix"
+      ],
+      "suivis": [
+        "Citrix / NetScaler"
+      ],
+      "cves": [
+        "CVE-2026-141120",
+        "CVE-2026-141113",
+        "CVE-2026-141116",
+        "CVE-2026-141112",
+        "CVE-2026-141119",
+        "CVE-2026-141123",
+        "CVE-2026-141122",
+        "CVE-2026-141111",
+        "CVE-2026-141121",
+        "CVE-2026-141110",
+        "CVE-2026-141118",
+        "CVE-2026-141114"
+      ],
+      "nbCves": 17,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142748"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-142748",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1699",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1699",
+      "titre": "Multiples vulnérabilités dans Microsoft .Net",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-133299",
+        "CVE-2026-133285",
+        "CVE-2026-139922",
+        "CVE-2026-136570",
+        "CVE-2026-135352",
+        "CVE-2026-136572",
+        "CVE-2026-128145",
+        "CVE-2026-133297",
+        "CVE-2026-133298",
+        "CVE-2026-136567",
+        "CVE-2026-133301",
+        "CVE-2026-133290"
+      ],
+      "nbCves": 25,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142748"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-142748",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1700",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1700",
+      "titre": "Multiples vulnérabilités dans Microsoft Windows",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-124082",
+        "CVE-2026-122762",
+        "CVE-2026-122848",
+        "CVE-2026-125586",
+        "CVE-2026-128149",
+        "CVE-2026-145269",
+        "CVE-2026-122488",
+        "CVE-2026-142712",
+        "CVE-2026-125478",
+        "CVE-2026-127986",
+        "CVE-2026-122968",
+        "CVE-2026-128289"
+      ],
+      "nbCves": 795,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.7398,
+      "epssCve": "CVE-2026-145705",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1734",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1734",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "SUSE"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-80547",
+        "CVE-2026-98532",
+        "CVE-2026-99299",
+        "CVE-2026-98740",
+        "CVE-2026-99338",
+        "CVE-2026-54369",
+        "CVE-2026-98476",
+        "CVE-2026-99297",
+        "CVE-2026-89959",
+        "CVE-2026-21933",
+        "CVE-2025-62168",
+        "CVE-2026-21932"
+      ],
+      "nbCves": 433,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.6583,
+      "epssCve": "CVE-2025-62168",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1722",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1722",
+      "titre": "Vulnérabilité dans Microsoft Windows",
+      "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-105519"
+      ],
+      "epssMax": 0.5547,
+      "epssCve": "CVE-2026-105519",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1684",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1684",
+      "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+      "resume": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est activement exploitée.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "date": "2026-12-07",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145693"
+      ],
+      "epssMax": 0.2379,
+      "epssCve": "CVE-2026-145693",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1719",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1719",
+      "titre": "Vulnérabilité dans Cisco Secure Email Gateway",
+      "resume": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans les journaux système.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-131530"
+      ],
+      "epssMax": 0.0997,
+      "epssCve": "CVE-2026-131530",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1716",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1716",
+      "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks indique que la vulnérabilité CVE-2026-0342 est activement exploitée.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Palo Alto Networks"
+      ],
+      "suivis": [
+        "Palo Alto Networks"
+      ],
+      "cves": [
+        "CVE-2026-131030",
+        "CVE-2026-131095",
+        "CVE-2026-131023",
+        "CVE-2026-125344",
+        "CVE-2026-130945",
+        "CVE-2026-130914",
+        "CVE-2026-131087",
+        "CVE-2026-131099",
+        "CVE-2026-131078",
+        "CVE-2026-131016",
+        "CVE-2026-131051",
+        "CVE-2026-126877"
+      ],
+      "nbCves": 307,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-0342",
+        "CVE-2026-125350"
+      ],
+      "epssMax": 0.068,
+      "epssCve": "CVE-2026-125350",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+          "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Palo Alto Networks - CVE-2026-0342",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/palo-alto-networks-cve-2026-0342-2026-12-10"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1718",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1718",
+      "titre": "Multiples vulnérabilités dans les produits Fortinet",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité CVE-2026-147577 est activement exploitée.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+      "date": "2026-12-10",
+      "editeurs": [
+        "Fortinet"
+      ],
+      "suivis": [
+        "Fortinet"
+      ],
+      "cves": [
+        "CVE-2026-149138",
+        "CVE-2026-149137",
+        "CVE-2026-142391",
+        "CVE-2026-142386",
+        "CVE-2026-142392",
+        "CVE-2026-142384",
+        "CVE-2026-142388",
+        "CVE-2026-147577",
+        "CVE-2026-144390",
+        "CVE-2026-142385",
+        "CVE-2026-149134",
+        "CVE-2026-149136"
+      ],
+      "nbCves": 18,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-147577"
+      ],
+      "epssMax": 0.04,
+      "epssCve": "CVE-2026-147577",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1702",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1702",
+      "titre": "Multiples vulnérabilités dans les produits Microsoft",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-118155",
+        "CVE-2026-132578",
+        "CVE-2026-141565",
+        "CVE-2026-142760",
+        "CVE-2026-133385",
+        "CVE-2026-134107",
+        "CVE-2026-133381",
+        "CVE-2026-144357",
+        "CVE-2026-145692",
+        "CVE-2026-122783",
+        "CVE-2026-132573",
+        "CVE-2026-133382"
+      ],
+      "nbCves": 261,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.1078,
+      "epssCve": "CVE-2026-130196",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1735",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1735",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Red Hat"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-98499",
+        "CVE-2026-53091",
+        "CVE-2026-46119",
+        "CVE-2026-72051",
+        "CVE-2026-139683",
+        "CVE-2026-89999",
+        "CVE-2026-52957",
+        "CVE-2026-74597",
+        "CVE-2026-74669",
+        "CVE-2026-143160",
+        "CVE-2026-52929",
+        "CVE-2026-59995"
+      ],
+      "nbCves": 171,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0918,
+      "epssCve": "CVE-2026-4890",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+          "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+          "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        },
+        {
+          "source": "ZATAZ",
+          "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
+          "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1704",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1704",
+      "titre": "Multiples vulnérabilités dans les produits Ivanti",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Ivanti"
+      ],
+      "suivis": [
+        "Ivanti"
+      ],
+      "cves": [
+        "CVE-2026-126125",
+        "CVE-2026-126124",
+        "CVE-2026-126126",
+        "CVE-2026-126127",
+        "CVE-2026-141275",
+        "CVE-2026-142393"
+      ],
+      "nbCves": 6,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0512,
+      "epssCve": "CVE-2026-141275",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Ivanti - CVE-2026-126124",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/ivanti-cve-2026-126124-2026-12-09"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1698",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1698",
+      "titre": "Multiples vulnérabilités dans Microsoft Office",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-130280",
+        "CVE-2026-129208",
+        "CVE-2026-122960",
+        "CVE-2026-141649",
+        "CVE-2026-130274",
+        "CVE-2026-129212",
+        "CVE-2026-130114",
+        "CVE-2026-130186",
+        "CVE-2026-129205",
+        "CVE-2026-130260",
+        "CVE-2026-130133",
+        "CVE-2026-130250"
+      ],
+      "nbCves": 230,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0276,
+      "epssCve": "CVE-2026-141666",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1711",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1711",
+      "titre": "Multiples vulnérabilités dans les produits Microsoft",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-122187",
+        "CVE-2026-125568",
+        "CVE-2026-125575",
+        "CVE-2026-122185",
+        "CVE-2026-126523"
+      ],
+      "nbCves": 5,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0216,
+      "epssCve": "CVE-2026-125575",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1710",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1710",
+      "titre": "Multiples vulnérabilités dans Microsoft Windows",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-125516",
+        "CVE-2026-125529",
+        "CVE-2026-125517",
+        "CVE-2026-122202",
+        "CVE-2026-125526",
+        "CVE-2026-125519",
+        "CVE-2026-125546",
+        "CVE-2026-125527",
+        "CVE-2026-125576",
+        "CVE-2026-103566",
+        "CVE-2026-125524",
+        "CVE-2026-125580"
+      ],
+      "nbCves": 14,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0145,
+      "epssCve": "CVE-2026-122202",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1701",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1701",
+      "titre": "Multiples vulnérabilités dans Microsoft Azure",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-126521",
+        "CVE-2026-120781",
+        "CVE-2026-136558",
+        "CVE-2026-124112",
+        "CVE-2026-126522",
+        "CVE-2026-130223",
+        "CVE-2026-58648",
+        "CVE-2026-121666",
+        "CVE-2026-125590"
+      ],
+      "nbCves": 9,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0131,
+      "epssCve": "CVE-2026-136558",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1681",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1681",
+      "titre": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP)",
+      "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "date": "2026-12-07",
+      "editeurs": [
+        "HPE Aruba Networking"
+      ],
+      "suivis": [
+        "HPE / Aruba"
+      ],
+      "cves": [
+        "CVE-2026-137286",
+        "CVE-2026-137299",
+        "CVE-2026-137303",
+        "CVE-2026-137287",
+        "CVE-2026-137297",
+        "CVE-2026-137298",
+        "CVE-2026-137295",
+        "CVE-2026-137302",
+        "CVE-2026-137301",
+        "CVE-2026-95799",
+        "CVE-2026-137300",
+        "CVE-2026-137304"
+      ],
+      "nbCves": 21,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0119,
+      "epssCve": "CVE-2026-137288",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+          "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "HPE - CVE-2026-137285",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/hpe-cve-2026-137285-2026-12-02"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1693",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1693",
+      "titre": "Multiples vulnérabilités dans les produits Mozilla",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Mozilla"
+      ],
+      "suivis": [
+        "Mozilla"
+      ],
+      "cves": [
+        "CVE-2026-147067",
+        "CVE-2026-147072",
+        "CVE-2026-147135",
+        "CVE-2026-147111",
+        "CVE-2026-147092",
+        "CVE-2026-147078",
+        "CVE-2026-147113",
+        "CVE-2026-147134",
+        "CVE-2026-147080",
+        "CVE-2026-147093",
+        "CVE-2026-147100",
+        "CVE-2026-147108"
+      ],
+      "nbCves": 133,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0086,
+      "epssCve": "CVE-2026-147076",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Mozilla - CVE-2026-147033",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/mozilla-cve-2026-147033-2026-12-10"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1709",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1709",
+      "titre": "Vulnérabilité dans Microsoft Office",
+      "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-131661"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0061,
+      "epssCve": "CVE-2026-131661",
+      "rce": true,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:10438",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "TeamViewer - CVE-2026-125690",
+      "resume": "Il s'agit d'une chaîne de vulnérabilités dans les clients TeamViewer. Solution de prise de contrôle à distance, de support et de partage d'écran multiplateforme (Windows, macOS...",
+      "lien": "https://cyberveille.esante.gouv.fr/alertes/teamviewer-cve-2026-125690-2026-12-08",
+      "date": "2026-12-08",
+      "editeurs": [
+        "TeamViewer"
+      ],
+      "suivis": [
+        "Microsoft",
+        "Apple",
+        "TeamViewer / AnyDesk"
+      ],
+      "cves": [
+        "CVE-2026-125690"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0742,
+      "epssCve": "CVE-2026-125690",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "BleepingComputer",
+          "titre": "TeamViewer urges customers to patch max severity RCE chain",
+          "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+          "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Ivanti warns of max-severity ITSM remote code execution flaw",
+          "lien": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+          "lien": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1733",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1733",
+      "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Ubuntu"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-99684",
+        "CVE-2026-142809",
+        "CVE-2026-99823",
+        "CVE-2026-138940",
+        "CVE-2026-99299",
+        "CVE-2026-99289",
+        "CVE-2026-99591",
+        "CVE-2026-99632",
+        "CVE-2026-138820",
+        "CVE-2026-99533",
+        "CVE-2026-100025",
+        "CVE-2026-99688"
+      ],
+      "nbCves": 1228,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0592,
+      "epssCve": "CVE-2019-13574",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1726",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1726",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Debian"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-99684",
+        "CVE-2026-142809",
+        "CVE-2026-139209",
+        "CVE-2026-139714",
+        "CVE-2026-143508",
+        "CVE-2026-143632",
+        "CVE-2026-138940",
+        "CVE-2026-143443",
+        "CVE-2026-139511",
+        "CVE-2026-99299",
+        "CVE-2026-143081",
+        "CVE-2026-99591"
+      ],
+      "nbCves": 1568,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0171,
+      "epssCve": "CVE-2026-99858",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1725",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1725",
+      "titre": "Multiples vulnérabilités dans le noyau Linux de Debian",
+      "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Debian"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-143203",
+        "CVE-2026-139209",
+        "CVE-2026-139714",
+        "CVE-2026-139290",
+        "CVE-2026-143508",
+        "CVE-2026-143632",
+        "CVE-2026-143235",
+        "CVE-2026-143370",
+        "CVE-2026-143387",
+        "CVE-2026-143443",
+        "CVE-2026-139511",
+        "CVE-2026-143081"
+      ],
+      "nbCves": 1158,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0163,
+      "epssCve": "CVE-2026-139281",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+          "lien": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+          "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+          "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Linux - CVE-2026-143522",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/linux-cve-2026-143522-2026-12-08"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:10444",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Red Hat - CVE-2026-141373",
+      "resume": "Il s'agit d'une vulnérabilité dans le catalog-operator d'Operator Lifecycle Manager de Red Hat OpenShift. Red Hat OpenShift Container Platform est une plateforme d'orchestration de...",
+      "lien": "https://cyberveille.esante.gouv.fr/alertes/red-hat-cve-2026-141373-2026-12-09",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Red Hat"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-141373"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0117,
+      "epssCve": "CVE-2026-141373",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1732",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1732",
+      "titre": "Multiples vulnérabilités dans les produits Microsoft",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139933",
+        "CVE-2026-145713"
+      ],
+      "nbCves": 2,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0099,
+      "epssCve": "CVE-2026-139933",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "autresCritiques": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1723",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1723",
+      "titre": "Multiples vulnérabilités dans Siemens Desigo CC",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "Siemens"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-145705",
+        "CVE-2026-142748"
+      ],
+      "nbCves": 2,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142748"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-142748",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1691",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1691",
+      "titre": "Multiples vulnérabilités dans les produits SAP",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+      "date": "2026-12-08",
+      "editeurs": [
+        "SAP"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-135832",
+        "CVE-2026-91403",
+        "CVE-2026-144756",
+        "CVE-2026-120176",
+        "CVE-2026-120163",
+        "CVE-2026-63074",
+        "CVE-2026-135834",
+        "CVE-2026-41901",
+        "CVE-2026-135833",
+        "CVE-2026-22013",
+        "CVE-2026-22018",
+        "CVE-2026-135830"
+      ],
+      "nbCves": 61,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-111497"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-111497",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "SAP NetWeaver - CVE-2026-109792",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/sap-netweaver-cve-2026-109792-2026-12-08"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1689",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1689",
+      "titre": "Multiples vulnérabilités dans les produits Schneider Electric",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "date": "2026-12-08",
+      "editeurs": [
+        "Schneider Electric"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-127148",
+        "CVE-2026-111497"
+      ],
+      "nbCves": 2,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-111497"
+      ],
+      "epssMax": 0.9999,
+      "epssCve": "CVE-2026-111497",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1736",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1736",
+      "titre": "Multiples vulnérabilités dans les produits IBM",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "date": "2026-12-11",
+      "editeurs": [
+        "IBM"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-110306",
+        "CVE-2016-0494",
+        "CVE-2026-91333",
+        "CVE-2026-91335",
+        "CVE-2026-91403",
+        "CVE-2015-1969",
+        "CVE-2016-0448",
+        "CVE-2020-2654",
+        "CVE-2026-78636",
+        "CVE-2026-110725",
+        "CVE-2026-93909",
+        "CVE-2026-50645"
+      ],
+      "nbCves": 183,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2016-3427"
+      ],
+      "epssMax": 0.9972,
+      "epssCve": "CVE-2015-4000",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1706",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1706",
+      "titre": "Vulnérabilité dans les produits Belden",
+      "resume": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "Belden"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.633,
+      "epssCve": "CVE-2026-114938",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1683",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1683",
+      "titre": "Multiples vulnérabilités dans Tenable OT",
+      "resume": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "date": "2026-12-07",
+      "editeurs": [
+        "Tenable"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-91403",
+        "CVE-2026-114946",
+        "CVE-2026-62574",
+        "CVE-2026-114941",
+        "CVE-2026-114938",
+        "CVE-2026-34282",
+        "CVE-2026-114943",
+        "CVE-2026-114942",
+        "CVE-2026-70907",
+        "CVE-2026-47063",
+        "CVE-2026-22016",
+        "CVE-2026-114944"
+      ],
+      "nbCves": 21,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.633,
+      "epssCve": "CVE-2026-114938",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1712",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1712",
+      "titre": "Multiples vulnérabilités dans les produits F5",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités CVE-2026-145717 et CVE-2026-144435 sont activement exploitées. L'éditeur fournit des indicateurs de…",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+      "date": "2026-12-09",
+      "editeurs": [
+        "F5"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-137447",
+        "CVE-2026-141133",
+        "CVE-2026-129557",
+        "CVE-2026-136269",
+        "CVE-2026-133570",
+        "CVE-2026-141135",
+        "CVE-2026-141132",
+        "CVE-2026-145717",
+        "CVE-2026-144435",
+        "CVE-2026-141128",
+        "CVE-2026-137663",
+        "CVE-2026-141138"
+      ],
+      "nbCves": 13,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145717",
+        "CVE-2026-144435"
+      ],
+      "epssMax": 0.1246,
+      "epssCve": "CVE-2026-145717",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+          "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "F5 - CVE-2026-145717",
+          "lien": "https://cyberveille.esante.gouv.fr/alertes/f5-cve-2026-145717-2026-12-10"
+        }
+      ],
+      "doublonDe": null
+    }
+  ],
+  "menaces": [
+    {
+      "id": "certfr:CERTFR-2026-ACT-051",
+      "source": "CERT-FR",
+      "type": "actualite",
+      "reference": "CERTFR-2026-ACT-051",
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+      "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+      "date": "2026-12-07",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "info",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "signauxPresse": [
+    {
+      "id": "actu:https://www.clubic.com/actualite-644140-cyberattaque-direction-generale-tresor-faille-microsoft.html",
+      "source": "Clubic",
+      "type": "actu",
+      "titre": "Des pirates sont entrés dans le système informatique du Trésor par une faille Microsoft",
+      "resume": "Un attaquant a pénétré dans le système informatique de la direction générale du Trésor, à Bercy, dans la nuit du 9 au 10 décembre, par une faille critique récente d'un logiciel Microsoft. Le ministère de l'Économie a annoncé hier que plusieurs services avaient été coupés par…",
+      "lien": "https://www.clubic.com/actualite-644140-cyberattaque-direction-generale-tresor-faille-microsoft.html",
+      "date": "2026-12-13",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "resume": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat…",
+      "lien": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "date": "2026-12-11",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft",
+        "Citrix / NetScaler"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active",
+        "zero-day"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "resume": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure…",
+      "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "date": "2026-12-11",
+      "editeurs": [],
+      "suivis": [
+        "Citrix / NetScaler"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exécution de code à distance"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.clubic.com/actualite-643963-windows-deux-jours-apres-le-patch-tuesday-microsoft-corrige-en-urgence-une-faille-deja-exploitee.html",
+      "source": "Clubic",
+      "type": "actu",
+      "titre": "Windows : deux jours après le Patch Tuesday, Microsoft corrige en urgence une faille déjà exploitée",
+      "resume": "Microsoft a publié une mise à jour de sécurité hors cycle pour Windows 10, Windows 11 et Windows Server. En cause, une vulnérabilité critique dans le serveur web IIS, dont l'éditeur confirme qu'elle fait déjà l'objet d'attaques.",
+      "lien": "https://www.clubic.com/actualite-643963-windows-deux-jours-apres-le-patch-tuesday-microsoft-corrige-en-urgence-une-faille-deja-exploitee.html",
+      "date": "2026-12-11",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active",
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "resume": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service…",
+      "lien": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "date": "2026-12-09",
+      "editeurs": [],
+      "suivis": [
+        "Ivanti"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique",
+        "exécution de code à distance"
+      ],
+      "relais": [
+        {
+          "source": "The Hacker News",
+          "titre": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+          "lien": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.clubic.com/actualite-643309-un-e-mail-piege-peut-suffire-a-compromettre-exchange-server-et-microsoft-n-a-toujours-pas-de-correctif.html",
+      "source": "Clubic",
+      "type": "actu",
+      "titre": "Un e-mail piégé peut suffire à compromettre Exchange Server, et Microsoft n'a toujours pas de correctif",
+      "resume": "Le CERT-FR alerte sur une nouvelle faille d'Exchange Server, déjà exploitée à l'aide d'un e-mail piégé ouvert dans Outlook Web Access. Faute de correctif, Microsoft ressort la parade provisoire qui avait servi au printemps.",
+      "lien": "https://www.clubic.com/actualite-643309-un-e-mail-piege-peut-suffire-a-compromettre-exchange-server-et-microsoft-n-a-toujours-pas-de-correctif.html",
+      "date": "2026-12-08",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "resume": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "date": "2026-12-08",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active",
+        "zero-day"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "resume": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.…",
+      "lien": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "date": "2026-12-07",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft",
+        "Apple"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "zero-day"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "resume": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a…",
+      "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "date": "2026-12-07",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-129817"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0183,
+      "epssCve": "CVE-2026-129817",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille non corrigée",
+        "faille critique",
+        "exécution de code à distance"
+      ],
+      "relais": [
+        {
+          "source": "The Hacker News",
+          "titre": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+          "lien": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "resume": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses…",
+      "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "date": "2026-12-10",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille non corrigée",
+        "faille critique"
+      ],
+      "relais": [
+        {
+          "source": "BleepingComputer",
+          "titre": "Unpatched critical orjson Python library flaws allow code execution",
+          "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    }
+  ]
+}
