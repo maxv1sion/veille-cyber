@@ -1,72 +1,72 @@
 {
-  "derniereCollecte": "2026-12-20T09:24:18.173Z",
-  "ajouts": 22,
-  "nbElements": 1712,
+  "derniereCollecte": "2026-12-21T10:36:07.116Z",
+  "ajouts": 27,
+  "nbElements": 1717,
   "sources": {
     "CERT-FR alertes": {
       "ok": true,
       "detail": "14 récents, 0 lus en détail",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "CERT-FR avis": {
       "ok": true,
-      "detail": "287 récents, 0 lus en détail",
-      "le": "2026-12-20T09:24:18.173Z"
+      "detail": "281 récents, 0 lus en détail",
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "CERT-FR cti": {
       "ok": true,
       "detail": "40 éléments",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "CERT-FR actualite": {
       "ok": true,
       "detail": "40 éléments",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "CERT-FR durcissement": {
       "ok": true,
       "detail": "6 éléments",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "CERT Santé": {
       "ok": true,
-      "detail": "0 éléments",
-      "le": "2026-12-20T09:24:18.173Z"
+      "detail": "10 éléments",
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "CISA KEV": {
       "ok": true,
-      "detail": "catalogue 2026.12.18 : 1861 entrées, 145 dans la période",
-      "le": "2026-12-20T09:24:18.173Z"
+      "detail": "catalogue 2026.12.18 : 1861 entrées, 144 dans la période",
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "ZATAZ": {
       "ok": true,
       "detail": "0 articles sur des failles, sur 10",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "BleepingComputer": {
       "ok": true,
       "detail": "3 articles sur des failles, sur 15",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "The Hacker News": {
       "ok": true,
       "detail": "26 articles sur des failles, sur 50",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "Clubic": {
       "ok": true,
-      "detail": "2 articles sur des failles, sur 50",
-      "le": "2026-12-20T09:24:18.173Z"
+      "detail": "1 articles sur des failles, sur 50",
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "LeMagIT": {
       "ok": true,
       "detail": "1 articles sur des failles, sur 20",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     },
     "EPSS": {
       "ok": true,
       "detail": "3000 CVE mises à jour",
-      "le": "2026-12-20T09:24:18.173Z"
+      "le": "2026-12-21T10:36:07.116Z"
     }
   }
 }

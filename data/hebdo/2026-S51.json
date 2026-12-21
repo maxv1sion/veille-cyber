@@ -1,0 +1,1961 @@
+{
+  "semaine": "2026-S51",
+  "debut": "2026-12-14",
+  "fin": "2026-12-20",
+  "genere": "2026-12-21T10:36:07.116Z",
+  "chiffres": {
+    "alertes": 2,
+    "avisCertFr": 10,
+    "avisCertSante": 23,
+    "kevAjoutees": 37,
+    "critiques": 44,
+    "signauxPresse": 6,
+    "surParcSuivi": 16
+  },
+  "alertes": [
+    {
+      "id": "certfr:CERTFR-2026-ALE-023",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-023",
+      "titre": "Vulnérabilité dans Cisco ASA et FTD",
+      "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de provoquer un déni de service à distance (Denial of Service, DoS) ou d'exécuter du code arbitraire à distance…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "date": "2026-12-17",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-131524"
+      ],
+      "epssMax": 0.0985,
+      "epssCve": "CVE-2026-131524",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "Clubic",
+          "titre": "Cisco dévoile une faille notée 10 sur 10 dans le VPN de ses pare-feu, activement exploitée par des pirates",
+          "lien": "https://www.clubic.com/actualite-644938-cisco-devoile-une-faille-notee-10-sur-10-dans-le-vpn-de-ses-pare-feu-activement-exploitee-par-des-pirates.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Cisco Secure Firewall ASA et FTD - CVE-2026-131524",
+          "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/cisco-secure-firewall-asa-et-ftd-cve-2026-131524-2026-12-18-0"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-ALE-024",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-024",
+      "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000",
+      "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile Access (SMA) 1000. Un attaquant capable de joindre l'interface de gestion peut lire la configuration de…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Sonicwall"
+      ],
+      "suivis": [
+        "SonicWall"
+      ],
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0193,
+      "epssCve": "CVE-2026-152654",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+          "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "kev": [
+    {
+      "id": "kev:CVE-2026-123903",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-123903",
+      "titre": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "resume": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "date": "2026-12-15",
+      "editeurs": [
+        "Broadcom"
+      ],
+      "suivis": [
+        "VMware / Broadcom"
+      ],
+      "cves": [
+        "CVE-2026-123903"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-123903"
+      ],
+      "epssMax": 0.8556,
+      "epssCve": "CVE-2026-123903",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+          "lien": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+          "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-145705",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-145705",
+      "titre": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "resume": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Microsoft"
+      ],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145705"
+      ],
+      "epssMax": 0.8079,
+      "epssCve": "CVE-2026-145705",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-142383",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-142383",
+      "titre": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "resume": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Fortinet"
+      ],
+      "suivis": [
+        "Fortinet"
+      ],
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142383"
+      ],
+      "epssMax": 0.7592,
+      "epssCve": "CVE-2026-142383",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-131524",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-131524",
+      "titre": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "resume": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-131524"
+      ],
+      "epssMax": 0.0985,
+      "epssCve": "CVE-2026-131524",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2022-26771",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2022-26771",
+      "titre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "resume": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Apple"
+      ],
+      "suivis": [
+        "Apple"
+      ],
+      "cves": [
+        "CVE-2022-26771"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2022-26771"
+      ],
+      "epssMax": 0.028,
+      "epssCve": "CVE-2022-26771",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2022-32793",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2022-32793",
+      "titre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "resume": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Apple"
+      ],
+      "suivis": [
+        "Apple"
+      ],
+      "cves": [
+        "CVE-2022-32793"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2022-32793"
+      ],
+      "epssMax": 0.0225,
+      "epssCve": "CVE-2022-32793",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2024-3157",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2024-3157",
+      "titre": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "resume": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Google"
+      ],
+      "suivis": [
+        "Google Chrome"
+      ],
+      "cves": [
+        "CVE-2024-3157"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2024-3157"
+      ],
+      "epssMax": 0.0189,
+      "epssCve": "CVE-2024-3157",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+          "lien": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-58073",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-58073",
+      "titre": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "resume": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Veeam"
+      ],
+      "suivis": [
+        "Veeam"
+      ],
+      "cves": [
+        "CVE-2026-58073"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-58073"
+      ],
+      "epssMax": 0.0163,
+      "epssCve": "CVE-2026-58073",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+          "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-58072",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-58072",
+      "titre": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "resume": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Veeam"
+      ],
+      "suivis": [
+        "Veeam"
+      ],
+      "cves": [
+        "CVE-2026-58072"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-58072"
+      ],
+      "epssMax": 0.0144,
+      "epssCve": "CVE-2026-58072",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2022-0342",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2022-0342",
+      "titre": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "resume": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Zyxel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2022-0342"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2022-0342"
+      ],
+      "epssMax": 0.9984,
+      "epssCve": "CVE-2022-0342",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2025-29927",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2025-29927",
+      "titre": "Vercel Next.js Improper Authorization Vulnerability",
+      "resume": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Action requise : Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Vercel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2025-29927"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2025-29927"
+      ],
+      "epssMax": 0.9971,
+      "epssCve": "CVE-2025-29927",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2025-4123",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2025-4123",
+      "titre": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "resume": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources. Action requise : Apply mitigations in accordance with vendor instructions,…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Grafana"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2025-4123"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2025-4123"
+      ],
+      "epssMax": 0.9881,
+      "epssCve": "CVE-2025-4123",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-142119",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-142119",
+      "titre": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "resume": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "date": "2026-12-15",
+      "editeurs": [
+        "ONLYOFFICE"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-142119"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142119"
+      ],
+      "epssMax": 0.3244,
+      "epssCve": "CVE-2026-142119",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2023-45648",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2023-45648",
+      "titre": "Apache Tomcat Improper Input Validation Vulnerability",
+      "resume": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Apache"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2023-45648"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2023-45648"
+      ],
+      "epssMax": 0.2781,
+      "epssCve": "CVE-2023-45648",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2025-54249",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2025-54249",
+      "titre": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "resume": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Adobe"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2025-54249"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2025-54249"
+      ],
+      "epssMax": 0.2579,
+      "epssCve": "CVE-2025-54249",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2024-37152",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2024-37152",
+      "titre": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "resume": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Argo Project"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2024-37152"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2024-37152"
+      ],
+      "epssMax": 0.2001,
+      "epssCve": "CVE-2024-37152",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2025-4388",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2025-4388",
+      "titre": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "resume": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Liferay"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2025-4388"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2025-4388"
+      ],
+      "epssMax": 0.1714,
+      "epssCve": "CVE-2025-4388",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-86934",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-86934",
+      "titre": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "resume": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes).…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Claris"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-86934"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-86934"
+      ],
+      "epssMax": 0.1049,
+      "epssCve": "CVE-2026-86934",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2024-38474",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2024-38474",
+      "titre": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "resume": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Apache"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2024-38474"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2024-38474"
+      ],
+      "epssMax": 0.0445,
+      "epssCve": "CVE-2024-38474",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+          "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+          "lien": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
+          "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+          "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2025-4576",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2025-4576",
+      "titre": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "resume": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Liferay"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2025-4576"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2025-4576"
+      ],
+      "epssMax": 0.0351,
+      "epssCve": "CVE-2025-4576",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-152079",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-152079",
+      "titre": "Acronis Backup OS Command Injection Vulnerability",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Acronis"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-152079"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-152079"
+      ],
+      "epssMax": 0.035,
+      "epssCve": "CVE-2026-152079",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-146859",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-146859",
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system. Action requise : Apply mitigations in…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-146859"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-146859"
+      ],
+      "epssMax": 0.034,
+      "epssCve": "CVE-2026-146859",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-155112",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-155112",
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system. Action requise : Apply mitigations in accordance with vendor…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-155112"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-155112"
+      ],
+      "epssMax": 0.0322,
+      "epssCve": "CVE-2026-155112",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-146888",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-146888",
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-146888"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-146888"
+      ],
+      "epssMax": 0.0307,
+      "epssCve": "CVE-2026-146888",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-151754",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-151754",
+      "titre": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "resume": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "date": "2026-12-17",
+      "editeurs": [
+        "Barracuda Networks"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-151754"
+      ],
+      "epssMax": 0.0278,
+      "epssCve": "CVE-2026-151754",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-133146",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-133146",
+      "titre": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "resume": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "date": "2026-12-17",
+      "editeurs": [
+        "Ping Identity"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-133146"
+      ],
+      "epssMax": 0.0271,
+      "epssCve": "CVE-2026-133146",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-146868",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-146868",
+      "titre": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "resume": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information,…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-146868"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-146868"
+      ],
+      "epssMax": 0.021,
+      "epssCve": "CVE-2026-146868",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2024-25608",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2024-25608",
+      "titre": "Liferay Portal and DXP Open Redirect Vulnerability",
+      "resume": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Liferay"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2024-25608"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2024-25608"
+      ],
+      "epssMax": 0.0206,
+      "epssCve": "CVE-2024-25608",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-154269",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-154269",
+      "titre": "Drupal Core Missing Authorization Vulnerability",
+      "resume": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "date": "2026-12-17",
+      "editeurs": [
+        "Drupal"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-154269"
+      ],
+      "epssMax": 0.0169,
+      "epssCve": "CVE-2026-154269",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-146857",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-146857",
+      "titre": "Mitel MiCollab SQL Injection Vulnerability",
+      "resume": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system. Action requise : Apply mitigations in accordance with…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-146857"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-146857"
+      ],
+      "epssMax": 0.0165,
+      "epssCve": "CVE-2026-146857",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-155111",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-155111",
+      "titre": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "resume": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-155111"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-155111"
+      ],
+      "epssMax": 0.0164,
+      "epssCve": "CVE-2026-155111",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2025-46337",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2025-46337",
+      "titre": "ADOdb SQL Injection Vulnerability",
+      "resume": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "date": "2026-12-16",
+      "editeurs": [
+        "ADOdb"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2025-46337"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2025-46337"
+      ],
+      "epssMax": 0.016,
+      "epssCve": "CVE-2025-46337",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-146879",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-146879",
+      "titre": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "resume": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata. Action requise : Apply mitigations in…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-146879"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-146879"
+      ],
+      "epssMax": 0.0157,
+      "epssCve": "CVE-2026-146879",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-120017",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-120017",
+      "titre": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "resume": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "date": "2026-12-16",
+      "editeurs": [
+        "SAP"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-120017"
+      ],
+      "epssMax": 0.013,
+      "epssCve": "CVE-2026-120017",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-41225",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-41225",
+      "titre": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "resume": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "date": "2026-12-16",
+      "editeurs": [
+        "F5"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-41225"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-41225"
+      ],
+      "epssMax": 0.0086,
+      "epssCve": "CVE-2026-41225",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-152070",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-152070",
+      "titre": "Acronis Backup Improper Authorization Vulnerability",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Acronis"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-152070"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-152070"
+      ],
+      "epssMax": 0.008,
+      "epssCve": "CVE-2026-152070",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-155117",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-155117",
+      "titre": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "resume": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Mitel"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-155117"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-155117"
+      ],
+      "epssMax": 0.006,
+      "epssCve": "CVE-2026-155117",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "parcSuivi": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1742",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1742",
+      "titre": "Multiples vulnérabilités dans les produits Cisco",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "date": "2026-12-17",
+      "editeurs": [
+        "Cisco"
+      ],
+      "suivis": [
+        "Cisco"
+      ],
+      "cves": [
+        "CVE-2026-131529",
+        "CVE-2026-131527",
+        "CVE-2026-131526",
+        "CVE-2026-131525"
+      ],
+      "nbCves": 4,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.014,
+      "epssCve": "CVE-2026-131529",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:37973",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Red Hat - CVE-2026-119789",
+      "resume": "Il s'agit d'une vulnérabilité de type contournement d'autorisation affectant le contrôleur forklift-controller de Red Hat Migration Toolkit for Virtualization. Red Hat Migration...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/red-hat-cve-2026-119789-2026-12-16",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Red Hat"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-119789"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.011,
+      "epssCve": "CVE-2026-119789",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1746",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1746",
+      "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap)",
+      "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+      "date": "2026-12-18",
+      "editeurs": [
+        "Linux"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0061,
+      "epssCve": "CVE-2026-145930",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+          "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38143",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "VMware ESX - CVE-2026-149556",
+      "resume": "Il s'agit d'un accès mémoire hors limites dans le tas, dans le périphérique graphique virtuel SVGA de VMware ESX, Workstation et Fusion (avis VMSA-2026-0012 de Broadcom). Un...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vmware-esx-cve-2026-149556-2026-12-19",
+      "date": "2026-12-19",
+      "editeurs": [
+        "VMware ESX"
+      ],
+      "suivis": [
+        "VMware / Broadcom"
+      ],
+      "cves": [
+        "CVE-2026-149556"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0048,
+      "epssCve": "CVE-2026-149556",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+          "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38137",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Google Chrome - CVE-2026-155242",
+      "resume": "Il s'agit d'une vulnérabilité d'utilisation de mémoire après libération dans le composant FileAPI de Google Chrome, classée critique par Google. Un attaquant distant peut amener un...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/google-chrome-cve-2026-155242-2026-12-19",
+      "date": "2026-12-19",
+      "editeurs": [
+        "Google Chrome"
+      ],
+      "suivis": [
+        "Google Chrome"
+      ],
+      "cves": [
+        "CVE-2026-155242"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "autresCritiques": [
+    {
+      "id": "certsante:37979",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Vite - CVE-2026-140097",
+      "resume": "Il s'agit d'une vulnérabilité d'encodage ou d'échappement incorrect de la sortie dans le serveur de développement de Vite. Vite est un outil de développement front-end pour...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vite-cve-2026-140097-2026-12-16",
+      "date": "2026-12-16",
+      "editeurs": [
+        "Vite"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-140097"
+      ],
+      "epssMax": 0.5948,
+      "epssCve": "CVE-2026-140097",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:37981",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "ONLYOFFICE - CVE-2026-142119",
+      "resume": "Il s'agit d'une vulnérabilité de désérialisation de données non fiables dans ONLYOFFICE Workspace, liée à l'absence de vérification d'intégrité des données ASP.NET ViewState (CWE...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/onlyoffice-cve-2026-142119-2026-12-16",
+      "date": "2026-12-16",
+      "editeurs": [
+        "ONLYOFFICE"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-142119"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-142119"
+      ],
+      "epssMax": 0.3244,
+      "epssCve": "CVE-2026-142119",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38135",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Barracuda Email Security Gateway - CVE-2026-151754",
+      "resume": "Il s'agit d'une vulnérabilité d'injection de commandes système dans l'interface web de Barracuda Email Security Gateway. Un composant de cette interface, lié aux journaux de...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/barracuda-email-security-gateway-cve-2026-151754-2026-12-19",
+      "date": "2026-12-19",
+      "editeurs": [
+        "Barracuda Email Security Gateway"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-151754"
+      ],
+      "epssMax": 0.0278,
+      "epssCve": "CVE-2026-151754",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38147",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Ping Identity PingAM - CVE-2026-133146",
+      "resume": "Il s'agit d'une vulnérabilité de validation incomplète dans l'auto-inscription de PingAM (avis SECADV202609 de Ping Identity). La liste des identifiants interdits à l'inscription...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/ping-identity-pingam-cve-2026-133146-2026-12-19",
+      "date": "2026-12-19",
+      "editeurs": [
+        "Ping Identity PingAM"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-133146"
+      ],
+      "epssMax": 0.0271,
+      "epssCve": "CVE-2026-133146",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1741",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1741",
+      "titre": "Vulnérabilité dans Drupal",
+      "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "date": "2026-12-17",
+      "editeurs": [
+        "Drupal"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-154269"
+      ],
+      "epssMax": 0.0169,
+      "epssCve": "CVE-2026-154269",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "menaces": [
+    {
+      "id": "certfr:CERTFR-2026-ACT-053",
+      "source": "CERT-FR",
+      "type": "actualite",
+      "reference": "CERTFR-2026-ACT-053",
+      "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+      "resume": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+      "date": "2026-12-17",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "info",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-ACT-052",
+      "source": "CERT-FR",
+      "type": "actualite",
+      "reference": "CERTFR-2026-ACT-052",
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+      "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+      "date": "2026-12-14",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "info",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "signauxPresse": [
+    {
+      "id": "actu:https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is…",
+      "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "date": "2026-12-19",
+      "editeurs": [],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "resume": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw…",
+      "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "date": "2026-12-18",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0158,
+      "epssCve": "CVE-2026-138442",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active",
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "resume": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company…",
+      "lien": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "date": "2026-12-14",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "zero-day"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "resume": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
+      "lien": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "date": "2026-12-14",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.clubic.com/actualite-644263-des-pirates-exploitent-une-faille-critique-de-vite-pour-faire-main-basse-sur-les-acces-a-claude-code-et-codex.html",
+      "source": "Clubic",
+      "type": "actu",
+      "titre": "Des pirates exploitent une faille critique de Vite pour faire main basse sur les accès à Claude Code et Codex",
+      "resume": "Trois variantes d'un même malware exploitant une faille critique dans l'outil de développement web Vite ont été repérées en moins de sept heures ce samedi. Objectif présumé : détourner les comptes des assistants IA pour en monnayer l'accès.",
+      "lien": "https://www.clubic.com/actualite-644263-des-pirates-exploitent-une-faille-critique-de-vite-pour-faire-main-basse-sur-les-acces-a-claude-code-et-codex.html",
+      "date": "2026-12-14",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille critique"
+      ],
+      "relais": [
+        {
+          "source": "Clubic",
+          "titre": "Home Assistant coupe l'accès à distance des versions 2026.12.1 et antérieures après la découverte de failles critiques",
+          "lien": "https://www.clubic.com/actualite-644200-home-assistant-coupe-l-acces-a-distance-des-versions-2026-12-1-et-anterieures-apres-la-decouverte-de-failles-critiques.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "resume": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "date": "2026-12-14",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille non corrigée",
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    }
+  ]
+}
