@@ -1,0 +1,703 @@
+{
+  "semaine": "2026-S52",
+  "debut": "2026-12-21",
+  "fin": "2026-12-27",
+  "genere": "2026-12-28T11:31:33.472Z",
+  "chiffres": {
+    "alertes": 1,
+    "avisCertFr": 7,
+    "avisCertSante": 13,
+    "kevAjoutees": 6,
+    "critiques": 12,
+    "signauxPresse": 5,
+    "surParcSuivi": 3
+  },
+  "alertes": [
+    {
+      "id": "certfr:CERTFR-2026-ALE-025",
+      "source": "CERT-FR",
+      "type": "alerte",
+      "reference": "CERTFR-2026-ALE-025",
+      "titre": "Multiples vulnérabilités dans les produits Papercut",
+      "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à jour. Selon l'éditeur, des attaques multi-étapes complexes générées par intelligence artificielle sont…",
+      "lien": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "date": "2026-12-24",
+      "editeurs": [
+        "Papercut"
+      ],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "kev": [
+    {
+      "id": "kev:CVE-2026-145459",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-145459",
+      "titre": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "resume": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "date": "2026-12-22",
+      "editeurs": [
+        "Apple"
+      ],
+      "suivis": [
+        "Apple"
+      ],
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145459"
+      ],
+      "epssMax": 0.0184,
+      "epssCve": "CVE-2026-145459",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-125615",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-125615",
+      "titre": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "resume": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "date": "2026-12-23",
+      "editeurs": [
+        "Six Apart"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-125615"
+      ],
+      "epssMax": 0.8246,
+      "epssCve": "CVE-2026-125615",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-138442",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-138442",
+      "titre": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "resume": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements”…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "date": "2026-12-22",
+      "editeurs": [
+        "ServiceNow"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-138442"
+      ],
+      "epssMax": 0.0333,
+      "epssCve": "CVE-2026-138442",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-156441",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-156441",
+      "titre": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "resume": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "date": "2026-12-23",
+      "editeurs": [
+        "Quantum"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-156441"
+      ],
+      "epssMax": 0.0162,
+      "epssCve": "CVE-2026-156441",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-144980",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-144980",
+      "titre": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "resume": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "date": "2026-12-23",
+      "editeurs": [
+        "Six Apart"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-144980"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-144980"
+      ],
+      "epssMax": 0.013,
+      "epssCve": "CVE-2026-144980",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "kev:CVE-2026-156442",
+      "source": "CISA KEV",
+      "type": "kev",
+      "reference": "CVE-2026-156442",
+      "titre": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "resume": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "date": "2026-12-23",
+      "editeurs": [
+        "Quantum"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-156442"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-156442"
+      ],
+      "epssMax": 0.0114,
+      "epssCve": "CVE-2026-156442",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "parcSuivi": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1748",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1748",
+      "titre": "Multiples vulnérabilités dans les produits Apple",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "date": "2026-12-22",
+      "editeurs": [
+        "Apple"
+      ],
+      "suivis": [
+        "Apple"
+      ],
+      "cves": [
+        "CVE-2026-145459",
+        "CVE-2026-114015"
+      ],
+      "nbCves": 2,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-145459"
+      ],
+      "epssMax": 0.0184,
+      "epssCve": "CVE-2026-145459",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "BleepingComputer",
+          "titre": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "lien": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Apple iOS et iPadOS - CVE-2026-145459",
+          "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apple-ios-et-ipados-cve-2026-145459-2026-12-22"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38259",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Red Hat OpenShift AI - CVE-2026-11599",
+      "resume": "Il s'agit d'une vulnérabilité de type Server-Side Request Forgery (SSRF) dans le composant odh-model-controller de Red Hat OpenShift AI. Red Hat OpenShift AI est une plateforme...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/red-hat-openshift-ai-cve-2026-11599-2026-12-24",
+      "date": "2026-12-24",
+      "editeurs": [
+        "Red Hat OpenShift AI"
+      ],
+      "suivis": [
+        "Linux"
+      ],
+      "cves": [
+        "CVE-2026-11599"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0064,
+      "epssCve": "CVE-2026-11599",
+      "rce": false,
+      "priorite": "moyenne",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "autresCritiques": [
+    {
+      "id": "certfr:CERTFR-2026-AVI-1749",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1749",
+      "titre": "Vulnérabilité dans les produits Vitejs",
+      "resume": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "date": "2026-12-22",
+      "editeurs": [
+        "Vitejs"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-140097"
+      ],
+      "epssMax": 0.5948,
+      "epssCve": "CVE-2026-140097",
+      "rce": true,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Vite - CVE-2026-140097",
+          "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vite-cve-2026-140097-2026-12-16"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38163",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "ServiceNow AI Platform - CVE-2026-138442",
+      "resume": "Il s'agit d'une vulnérabilité d'évasion du bac à sable d'exécution des scripts de ServiceNow AI Platform. Un attaquant distant non authentifié peut contourner les restrictions du...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/servicenow-ai-platform-cve-2026-138442-2026-12-21",
+      "date": "2026-12-21",
+      "editeurs": [
+        "ServiceNow AI Platform"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-138442"
+      ],
+      "epssMax": 0.0333,
+      "epssCve": "CVE-2026-138442",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    },
+    {
+      "id": "certfr:CERTFR-2026-AVI-1747",
+      "source": "CERT-FR",
+      "type": "avis",
+      "reference": "CERTFR-2026-AVI-1747",
+      "titre": "Vulnérabilité dans PingIdentity PingAM",
+      "resume": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "lien": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "date": "2026-12-22",
+      "editeurs": [
+        "PingIdentity"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-133146"
+      ],
+      "epssMax": 0.0287,
+      "epssCve": "CVE-2026-133146",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "presse": [
+        {
+          "source": "The Hacker News",
+          "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        },
+        {
+          "source": "BleepingComputer",
+          "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+          "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "source": "The Hacker News",
+          "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "aussi": [
+        {
+          "source": "CERT Santé",
+          "titre": "Ping Identity PingAM - CVE-2026-133146",
+          "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/ping-identity-pingam-cve-2026-133146-2026-12-19"
+        }
+      ],
+      "doublonDe": null
+    },
+    {
+      "id": "certsante:38161",
+      "source": "CERT Santé",
+      "type": "avis",
+      "titre": "Mitel MiCollab - CVE-2026-146868",
+      "resume": "Il s'agit d'une vulnérabilité de téléversement de fichier arbitraire dans le composant MiCollab Client Service de Mitel MiCollab et de MiVB SVI (avis MISA-2026-0015). Le contenu...",
+      "lien": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/mitel-micollab-cve-2026-146868-2026-12-21",
+      "date": "2026-12-21",
+      "editeurs": [
+        "Mitel MiCollab"
+      ],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-146868"
+      ],
+      "nbCves": 1,
+      "kev": true,
+      "cvesKev": [
+        "CVE-2026-146868"
+      ],
+      "epssMax": 0.0245,
+      "epssCve": "CVE-2026-146868",
+      "rce": false,
+      "priorite": "critique",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "menaces": [
+    {
+      "id": "certfr:CERTFR-2026-CTI-011",
+      "source": "CERT-FR",
+      "type": "cti",
+      "reference": "CERTFR-2026-CTI-011",
+      "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+      "resume": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
+      "lien": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "date": "2026-12-21",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "info",
+      "cloturee": null,
+      "rancongiciel": false,
+      "officiel": null,
+      "officielInfo": null,
+      "doublonDe": null
+    }
+  ],
+  "signauxPresse": [
+    {
+      "id": "actu:https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "resume": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session…",
+      "lien": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-24",
+      "editeurs": [],
+      "suivis": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "faille non corrigée"
+      ],
+      "relais": [
+        {
+          "source": "BleepingComputer",
+          "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "resume": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
+      "lien": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "nbCves": 1,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": 0.0081,
+      "epssCve": "CVE-2026-107101",
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active",
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "type": "actu",
+      "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "resume": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10…",
+      "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "date": "2026-12-25",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exécution de code à distance",
+        "faille critique"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-24",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "zero-day",
+        "faille non corrigée"
+      ],
+      "relais": [
+        {
+          "source": "The Hacker News",
+          "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+          "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    },
+    {
+      "id": "actu:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "type": "actu",
+      "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "resume": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "date": "2026-12-21",
+      "editeurs": [],
+      "suivis": [],
+      "cves": [],
+      "nbCves": 0,
+      "kev": false,
+      "cvesKev": [],
+      "epssMax": null,
+      "epssCve": null,
+      "rce": false,
+      "priorite": "haute",
+      "cloturee": null,
+      "rancongiciel": false,
+      "signaux": [
+        "exploitation active"
+      ],
+      "relais": [],
+      "officiel": null,
+      "officielInfo": null,
+      "principal": true,
+      "doublonDe": null
+    }
+  ]
+}
